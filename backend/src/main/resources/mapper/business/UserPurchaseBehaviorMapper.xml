@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fank.f1k2.business.dao.UserPurchaseBehaviorMapper">
+
+    <!-- 分页查询 -->
+    <select id="queryPage" resultType="java.util.LinkedHashMap">
+        SELECT id,
+               product_id,
+               product_name,
+               brand,
+               specifications,
+               category_lv1,
+               category_lv2,
+               unit_price,
+               inventory_status,
+               negative_review_rate,
+               gender,
+               age_range,
+               occupation,
+               city_category,
+               stay_duration,
+               marital_status,
+               city_level,
+               residence_city,
+               purchase_date,
+               purchase_time_slot,
+               payment_method,
+               purchase_channel,
+               is_promotion,
+               purchase_quantity,
+               total_amount,
+               discount_amount,
+               consumption_season,
+               member_level,
+               member_points,
+               customer_loyalty,
+               repurchase_cycle,
+               marketing_method,
+               buy_count_daily,
+               buy_count_food,
+               buy_count_tools,
+               buy_count_apparel,
+               buy_count_home,
+               buy_count_beauty,
+               buy_count_baby,
+               buy_count_digital,
+               logistics_method,
+               logistics_duration,
+               is_return,
+               return_reason
+        FROM user_purchase_behavior
+        WHERE 1 = 1
+        ORDER BY purchase_date DESC
+    </select>
+</mapper>
