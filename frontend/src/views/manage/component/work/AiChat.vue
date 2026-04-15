@@ -6,7 +6,7 @@
       <div class="chat-header">
         <h2 class="chat-title">
           <a-icon type="message" theme="filled" style="color: #1890ff; margin-right: 12px;" />
-          党员知识问答
+          用户知识问答
         </h2>
       </div>
       <!-- 聊天消息区域 -->
@@ -72,7 +72,7 @@ export default {
       messages: [
         {
           type: 'ai',
-          content: '您好！我是党员知识问答助手，有任何关于党员知识的问题都可以问我哦！',
+          content: '您好！我是用户知识问答助手，有任何关于用户知识的问题都可以问我哦！',
           time: moment().format('HH:mm:ss')
         }
       ],

@@ -131,19 +131,6 @@ export default {
           </a-popover>
         }
       }, {
-        title: '用户类型',
-        dataIndex: 'roleFlag',
-        customRender: (text, row, index) => {
-          switch (text) {
-            case '1':
-              return <a-tag color="#48ad20">用户</a-tag>
-            case '2':
-              return <a-tag color="#2eabff">党员</a-tag>
-            default:
-              return '- -'
-          }
-        }
-      }, {
         title: '关注人名称',
         ellipsis: true,
         dataIndex: 'collectUsername',
@@ -165,19 +152,6 @@ export default {
             </template>
             <a-avatar shape="square" icon="user" src={ 'http://127.0.0.1:9527/imagesWeb/' + record.collectAvatar } />
           </a-popover>
-        }
-      }, {
-        title: '关注人类型',
-        dataIndex: 'collectRoleFlag',
-        customRender: (text, row, index) => {
-          switch (text) {
-            case '1':
-              return <a-tag color="#48ad20">用户</a-tag>
-            case '2':
-              return <a-tag color="#2eabff">党员</a-tag>
-            default:
-              return '- -'
-          }
         }
       }, {
         title: '关注时间',

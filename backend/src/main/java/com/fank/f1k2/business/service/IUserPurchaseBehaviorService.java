@@ -28,4 +28,33 @@ public interface IUserPurchaseBehaviorService extends IService<UserPurchaseBehav
      * @return 结果
      */
     LinkedHashMap<String, Object> queryHomeData();
+
+    /**
+     * 查询人口统计学分布统计
+     *
+     * @return 结果
+     */
+    LinkedHashMap<String, Object> queryDemographicsStats();
+
+    /**
+     * 查询地域差异分析统计
+     *
+     * @return 结果
+     */
+    LinkedHashMap<String, Object> queryRegionalAnalysis();
+
+
+    /**
+     * 查询品类偏好与品牌贡献度分析
+     *
+     * @return 结果
+     */
+    LinkedHashMap<String, Object> queryCategoryAndBrandAnalysis();
+
+    /**
+     * 查询售后漏斗分析
+     *
+     * @return 结果
+     */
+    LinkedHashMap<String, Object> queryAfterSalesFunnel();
 }
