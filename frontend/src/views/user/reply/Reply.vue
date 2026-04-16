@@ -137,19 +137,6 @@ export default {
           </a-popover>
         }
       }, {
-        title: '用户类型',
-        dataIndex: 'roleFlag',
-        customRender: (text, row, index) => {
-          switch (text) {
-            case '1':
-              return <a-tag color="#48ad20">用户</a-tag>
-            case '2':
-              return <a-tag color="#2eabff">党员</a-tag>
-            default:
-              return '- -'
-          }
-        }
-      }, {
         title: '所属贴子',
         ellipsis: true,
         dataIndex: 'title',
